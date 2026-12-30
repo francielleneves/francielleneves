@@ -1,6 +1,5 @@
-<!-- Quando o portfólio estiver no ar, troque o endereço abaixo e apague as marcas de comentário:
-<p align="center"><a href="https://ENDERECO-DO-PORTFOLIO"><b>Ver meu portfólio</b></a></p>
--->
+
+<p align="center"><a href="https://francieleneves.vercel.app/"><b>Ver meu portfólio</b></a></p>
 
 <p>
   <img src="assets/capa.webp" width="100%" alt="Franciele Rodrigues Neves. Estágio em Desenvolvimento, Front-End Angular, Python, IA e Dados.">
